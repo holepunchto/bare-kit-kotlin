@@ -31,6 +31,7 @@ add_library_targets(
     PRIVATE
       JNI::JNI
       $<LINK_LIBRARY:WHOLE_ARCHIVE,bare_kit::static>
+    SHARED PRIVATE
       bare_kit::exports
   TYPE SHARED
   EXPORTS_FROM

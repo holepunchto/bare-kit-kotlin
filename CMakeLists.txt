@@ -14,12 +14,12 @@ use_java()
 set(BARE_KIT_KOTLIN_ENGINE "v8" CACHE STRING "The JavaScript engine to build Bare Kit with, either v8 or quickjs")
 
 if(BARE_KIT_KOTLIN_ENGINE STREQUAL "quickjs")
-  set(BARE_ENGINE "github:holepunchto/libqjs#da91a16")
+  set(BARE_ENGINE "github:holepunchto/libqjs#8a33991")
 elseif(NOT BARE_KIT_KOTLIN_ENGINE STREQUAL "v8")
   message(FATAL_ERROR "Unknown engine '${BARE_KIT_KOTLIN_ENGINE}'")
 endif()
 
-fetch_package("github:holepunchto/bare-kit@3.4.0")
+fetch_package("github:holepunchto/bare-kit@3.5.0")
 
 add_library_targets(
   bare_kit_kotlin

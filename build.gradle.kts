@@ -13,7 +13,7 @@ plugins {
 
 group = "com.github.holepunchto"
 
-version = System.getenv("VERSION") ?: "0.2.9"
+version = System.getenv("VERSION") ?: "0.2.10"
 
 val engine = providers.gradleProperty("bareKit.engine").get()
 
